@@ -1,5 +1,23 @@
 [
   {
+    "slug": "wesolych-swiat-bozego-narodzenia-2026",
+    "title": "Wesołych Świąt Bożego Narodzenia 2026",
+    "cover": {
+      "src": "/media/images/wesolychswiat_26_przepiorka.jpg",
+      "width": 1728,
+      "height": 2304,
+      "alt": "Wesołych Świąt Bożego Narodzenia 2026"
+    },
+    "photos": [
+      {
+        "src": "/media/images/wesolychswiat_26_przepiorka.jpg",
+        "width": 1728,
+        "height": 2304,
+        "alt": "Wesołych Świąt Bożego Narodzenia 2026"
+      }
+    ]
+  },
+  {
     "slug": "polowanie-wigilijne-2026",
     "title": "Polowanie Wigilijne 2026",
     "cover": {
