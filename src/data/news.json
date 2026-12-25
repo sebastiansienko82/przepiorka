@@ -1,5 +1,19 @@
 [
   {
+    "slug": "wesolych-swiat-bozego-narodzenia-oraz-szczesliwego-nowego-roku",
+    "title": "Wesołych Świąt Bożego Narodzenia oraz Szczęśliwego Nowego Roku",
+    "date": "2026-12-25",
+    "dateLabel": "25 grudnia 2026",
+    "excerpt": "Wesołych Świąt Bożego Narodzenia oraz Szczęśliwego Nowego Roku dla wszystkich Członków Koła oraz ich Rodzin! Darz Bór!",
+    "html": "<p>Wesołych Świąt Bożego Narodzenia oraz Szczęśliwego Nowego Roku dla wszystkich Członków Koła oraz ich Rodzin!</p>\n<p><strong>Darz Bór!</strong></p>\n<p>Koło Łowieckie „Przepiórka” w Księżynie</p>",
+    "image": {
+      "src": "/media/images/wesolychswiat_26_darzbor.jpg",
+      "width": 1024,
+      "height": 768,
+      "alt": "Kartka świąteczna: jeleń na śniegu, przepiórki i róg myśliwski. Wesołych Świąt Bożego Narodzenia oraz Szczęśliwego Nowego Roku. Darz Bór! Koło Łowieckie Przepiórka w Księżynie."
+    }
+  },
+  {
     "slug": "zdzislaw-henryk-silkowski",
     "title": "Zdzisław Henryk Siłkowski",
     "date": "2026-09-08",
